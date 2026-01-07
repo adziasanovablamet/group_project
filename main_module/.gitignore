@@ -1,0 +1,5 @@
+*.pdb
+
+/MainModule/.vs
+/MainModule/MainModule
+/MainModule/x64
